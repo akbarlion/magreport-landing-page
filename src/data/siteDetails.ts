@@ -1,12 +1,12 @@
 export const siteDetails = {
-    siteName: 'Finwise',
-    siteUrl: 'https://finwise-omega.vercel.app/',
+    siteName: 'MagReport',
+    siteUrl: 'https://magreport-landing-page.vercel.app/',
     metadata: {
-        title: 'Finwise - Next.js and Tailwind CSS Landing Page Template',
-        description: 'Finwise empowers businesses with cutting-edge technology solutions to drive success and efficiency.',
+        title: 'MagReport - Aplikasi Laporan Magang Digital',
+        description: 'MagReport membantu mahasiswa mengelola dan membuat laporan magang secara digital dengan mudah dan profesional.',
     },
-    language: 'en-us',
-    locale: 'en-US',
-    siteLogo: `${process.env.BASE_PATH || ''}/images/logo.png`, // or use a string for the logo e.g. "TechStartup"
+    language: 'id-id',
+    locale: 'id-ID',
+    siteLogo: `${process.env.BASE_PATH || ''}/images/logo.png`, // or use a string for the logo e.g. "MagReport"
     googleAnalyticsId: '', // e.g. G-XXXXXXX,
 }

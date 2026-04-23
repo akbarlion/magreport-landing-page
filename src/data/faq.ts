@@ -3,23 +3,23 @@ import { siteDetails } from "./siteDetails";
 
 export const faqs: IFAQ[] = [
     {
-        question: `Is ${siteDetails.siteName} secure?`,
-        answer: 'Absolutely. We use bank-level encryption to protect your data and never store your login information. Plus, our biometric authentication adds an extra layer of security.',
+        question: `Apakah data laporan di ${siteDetails.siteName} aman?`,
+        answer: 'Tentu saja! Kami menggunakan enkripsi tingkat militer untuk melindungi data Anda dan tidak pernah menyimpan informasi pribadi yang sensitif.',
     },
     {
-        question: `Can I use ${siteDetails.siteName} on multiple devices?`,
-        answer: 'Absolutely! Your Finwise account syncs seamlessly across all your devices - smartphone, tablet, and computer.',
+        question: `Bisakah saya menggunakan ${siteDetails.siteName} di berbagai perangkat?`,
+        answer: 'Absolutely! Akun MagReport Anda tersinkronisasi dengan sempurna di semua perangkat - smartphone, tablet, dan komputer.',
     },
     {
-        question: 'Can I connect all my bank accounts?',
-        answer: `Yes! ${siteDetails.siteName} supports connections with over 10,000 financial institutions worldwide. Simply log in through our secure portal to link your accounts.`
+        question: 'Bisakah saya mengekspor laporan dalam format PDF?',
+        answer: `Ya! ${siteDetails.siteName} mendukung ekspor laporan dalam berbagai format termasuk PDF, Word, dan Excel untuk memudahkan penyerahan ke pembimbing.`
     },
     {
-        question: 'Do I need any financial expertise to use the investing features?',
-        answer: 'Not at all! Our expert-curated portfolios and educational resources make investing accessible to everyone, regardless of experience level.',
+        question: 'Apakah saya perlu pengalaman khusus untuk menggunakan aplikasi ini?',
+        answer: 'Tidak sama sekali! Interface MagReport dirancang user-friendly dengan tutorial lengkap yang memudahkan mahasiswa dari berbagai jurusan.',
     },
     {
-        question: 'What if I need help using the app?',
-        answer: 'Our dedicated support team is available 24/7 via chat or email. Plus, we offer extensive in-app tutorials and a comprehensive knowledge base to help you make the most of Finwise.'
+        question: 'Bagaimana jika saya butuh bantuan menggunakan aplikasi?',
+        answer: 'Tim support kami tersedia 24/7 melalui chat atau email. Plus, kami menyediakan tutorial lengkap dan knowledge base untuk membantu Anda memaksimalkan penggunaan MagReport.'
     }
 ];

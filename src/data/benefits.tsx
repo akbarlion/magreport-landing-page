@@ -4,66 +4,66 @@ import { IBenefit } from "@/types"
 
 export const benefits: IBenefit[] = [
     {
-        title: "Smart Budgeting",
-        description: "Take the guesswork out of managing your money. Our AI-powered budgeting tool adapts to your lifestyle and helps you stay on track.",
+        title: "Laporan Magang",
+        description: "Catat dan kelola laporan magang Anda secara full di tangan Anda.",
         bullets: [
             {
-                title: "Intelligent Categorization",
-                description: "Automatically sorts your transactions for crystal-clear insights.",
+                title: "Laporan Harian Otomatis",
+                description: "Catat aktivitas magang harian dengan template yang mudah digunakan.",
                 icon: <FiBarChart2 size={26} />
             },
             {
-                title: "Customizable Goals",
-                description: "Set and track financial objectives that matter to you.",
+                title: "Progress Tracking",
+                description: "Pantau pencapaian target dan milestone magang secara real-time.",
                 icon: <FiTarget size={26} />
             },
             {
-                title: "Predictive Analysis",
-                description: "Get ahead of your finances with spending forecasts and alerts.",
+                title: "Export & Share",
+                description: "Ekspor laporan dalam format PDF untuk diserahkan ke pembimbing.",
                 icon: <FiTrendingUp size={26} />
             }
         ],
         imageSrc: "/images/mockup-1.webp"
     },
     {
-        title: "Seamless Investing",
-        description: "Start building wealth today, no financial degree required. Finwise makes investing accessible and straightforward.",
+        title: "Template Profesional",
+        description: "Akses berbagai template laporan yang sudah disesuaikan dengan standar industri dan akademik.",
         bullets: [
             {
-                title: "Micro-Investing",
-                description: "Begin with as little as $1 and watch your money grow.",
+                title: "Template Beragam",
+                description: "Pilihan template untuk berbagai jenis magang dan jurusan.",
                 icon: <FiDollarSign size={26} />
             },
             {
-                title: "Expert Portfolios",
-                description: "Choose from investment strategies tailored to your risk tolerance.",
+                title: "Format Standar",
+                description: "Template mengikuti format standar yang diterima universitas.",
                 icon: <FiBriefcase size={26} />
             },
             {
-                title: "Real-Time Performance",
-                description: "Track your investments with easy-to-understand metrics and visuals.",
+                title: "Customizable",
+                description: "Sesuaikan template dengan kebutuhan spesifik perusahaan Anda.",
                 icon: <FiPieChart size={26} />
             }
         ],
         imageSrc: "/images/mockup-2.webp"
     },
     {
-        title: "Bank-Grade Security",
-        description: "Your financial data deserves the best protection. Rest easy knowing Finwise employs cutting-edge security measures.",
+        title: "Keamanan Data Terjamin",
+        description: "Data laporan magang Anda tersimpan aman dengan enkripsi tingkat militer dan backup otomatis.",
         bullets: [
             {
-                title: "Military-Grade Encryption",
-                description: "Your information is safeguarded with the highest level of encryption.",
+                title: "Enkripsi End-to-End",
+                description: "Semua data dienkripsi dengan standar keamanan tertinggi.",
                 icon: <FiLock size={26} />
             },
             {
-                title: "Biometric Authentication",
-                description: "Access your account securely with fingerprint or facial recognition.",
+                title: "Backup Otomatis",
+                description: "Data Anda di-backup secara otomatis ke cloud storage.",
                 icon: <FiUser size={26} />
             },
             {
-                title: "Real-Time Fraud Detection",
-                description: "Our system constantly monitors for suspicious activity to keep your money safe.",
+                title: "Access Control",
+                description: "Kontrol akses yang ketat untuk melindungi privasi laporan Anda.",
                 icon: <FiShield size={26} />
             }
         ],

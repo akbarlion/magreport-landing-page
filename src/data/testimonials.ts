@@ -3,21 +3,21 @@ import { siteDetails } from "./siteDetails";
 
 export const testimonials: ITestimonial[] = [
     {
-        name: 'John Smith',
-        role: 'CEO at Company',
-        message: `${siteDetails.siteName}'s AI-driven insights have transformed how we approach financial planning for our clients. It's an invaluable resource in the modern financial landscape.`,
+        name: 'Andi Pratama',
+        role: 'Mahasiswa Teknik Informatika',
+        message: `${siteDetails.siteName} sangat membantu saya dalam mengorganisir laporan magang. Template yang disediakan sangat lengkap dan mudah digunakan.`,
         avatar: '/images/testimonial-1.webp',
     },
     {
-        name: 'Jane Doe',
-        role: 'CTO at Startup',
-        message: `As a CTO, I'm impressed by ${siteDetails.siteName}'s robust security measures and seamless integrations. It's rare to find an app that balances user-friendliness with such advanced technology.`,
+        name: 'Sari Dewi',
+        role: 'Mahasiswa Manajemen',
+        message: `Sebagai mahasiswa yang sibuk, ${siteDetails.siteName} memudahkan saya membuat laporan harian tanpa ribet. Fitur reminder-nya juga sangat membantu!`,
         avatar: '/images/testimonial-2.webp',
     },
     {
-        name: 'Emily Johnson',
-        role: 'Product Manager',
-        message: `${siteDetails.siteName} is revolutionizing personal finance management. Its intuitive design and powerful features make it an indispensable tool for anyone serious about financial growth.`,
+        name: 'Budi Santoso',
+        role: 'Mahasiswa Akuntansi',
+        message: `${siteDetails.siteName} mengubah cara saya mendokumentasikan kegiatan magang. Export PDF-nya professional banget, pembimbing juga puas dengan hasilnya.`,
         avatar: '/images/testimonial-3.webp',
     },
 ];

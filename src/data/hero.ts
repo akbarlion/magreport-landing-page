@@ -1,5 +1,5 @@
 export const heroDetails = {
-    heading: 'Smart, Secure, Simple Financial Management',
-    subheading: 'From effortless budgeting to real-time investment insights, Finwise puts you in control of your money like never before',
+    heading: 'Kelola Laporan Magang dengan Mudah dan Efisien',
+    subheading: 'Dari pencatatan harian hingga laporan akhir, MagReport membantu mahasiswa mengelola dokumentasi magang secara profesional',
     centerImageSrc: '/images/hero-mockup.webp',
 }

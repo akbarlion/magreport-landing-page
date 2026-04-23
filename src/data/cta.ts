@@ -1,6 +1,6 @@
 export const ctaDetails = {
-    heading: 'Join Over 1 Million Users To Transform Your Finances',
-    subheading: 'Your journey to financial freedom starts here. Download Finwise today and take the first step towards a brighter financial future!',
+    heading: 'Bergabung dengan 10,000+ Mahasiswa yang Sudah Menggunakan MagReport',
+    subheading: 'Mulai kelola laporan magang Anda dengan lebih mudah dan profesional. Download MagReport sekarang dan rasakan perbedaannya!',
     appStoreUrl: '#',
     googlePlayUrl: '#'
 }
